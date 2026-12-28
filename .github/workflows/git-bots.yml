@@ -23,7 +23,7 @@ jobs:
           output-dir: bots
           # auto finds the agents in your pull requests. Add others by name, as in
           # "auto, codex, cursor", or name them all yourself.
-          agents: auto, codex, cursor
+          agents: auto, codex, cursor, mistral, opencode, pi
       - name: Commit the band if it changed
         shell: bash
         run: |
