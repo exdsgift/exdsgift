@@ -1,0 +1,28 @@
+{
+  "login": "exdsgift",
+  "collected": "2026-12-28",
+  "pull_requests": 321,
+  "agents": [
+    {
+      "agent": "claude",
+      "pull_requests": 304,
+      "merged": 280,
+      "last_merged": "2026-12-28",
+      "fed": true
+    },
+    {
+      "agent": "copilot",
+      "pull_requests": 56,
+      "merged": 56,
+      "last_merged": "2026-12-02",
+      "fed": false
+    },
+    {
+      "agent": "devin",
+      "pull_requests": 2,
+      "merged": 1,
+      "last_merged": "2026-10-07",
+      "fed": false
+    }
+  ]
+}
