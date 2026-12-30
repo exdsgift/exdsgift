@@ -1,0 +1,10 @@
+# What git-dungeon shows: https://github.com/exdsgift/git-dungeon
+agents = "auto, codex, cursor, mistral, opencode, pi"
+
+[places]
+"Atena-IT/open-arena" = "arena"
+"exdsgift/aseri" = "hold"
+"exdsgift/shuji-skills" = "garden"
+"exdsgift/git-bots" = "tower"
+"exdsgift/git-cells" = "cells"
+"SynaLinks/synalinks" = "ruins"
