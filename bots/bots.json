@@ -1,13 +1,13 @@
 {
   "login": "exdsgift",
-  "collected": "2026-12-30",
-  "pull_requests": 332,
+  "collected": "2026-12-31",
+  "pull_requests": 337,
   "agents": [
     {
       "agent": "claude",
-      "pull_requests": 315,
-      "merged": 296,
-      "last_merged": "2026-12-29",
+      "pull_requests": 320,
+      "merged": 301,
+      "last_merged": "2026-12-30",
       "fed": true
     },
     {
